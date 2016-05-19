@@ -64,3 +64,49 @@ pyenv versions
 ```console
 python -V
 ```
+
+## Instalando o pyenv no Mac OS
+
+```python
+~$: git clone https://github.com/yyuu/pyenv.git ~/.pyenv
+```
+
+se vc estiver usando o bash normal do mac só fazer
+
+```python
+~$: echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bash_profile 
+~$: echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bash_profile
+~$: echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
+```
+
+na documentação do pyenv manda fazer o comando abaixo para reiniciar o shell
+
+```python
+~$: exec $SHELL
+```
+
+porém no meu caso esse comando acima não funcionou, ele não deu o reload nas novas variáveis que imputamos no shell portanto eu fiz
+
+```python
+~$: source ~/.bash_profile
+~$: echo $PATH /Users/seunomedeusuario/.pyenv/shims:/Users/seunomedeusuario/.pyenv/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
+~$: echo $PYENV_ROOT /Users/seunomedeusuario/.pyenv
+```
+
+para ver quais versoes do python tem instaladas na sua maquina digite:
+
+```python
+~$: pyenv versions
+```
+
+se quiser instalar a versao mais nova do python:
+
+```python
+~$: pyenv install 3.5.1
+```
+
+depois configure a versao nova (3.5.1):
+
+```python
+~$: pyenv global 3.5.1
+```
