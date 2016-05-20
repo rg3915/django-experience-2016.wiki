@@ -1,7 +1,5 @@
 Welcome to the django-experience wiki!
 
-[Leia o README do dev](https://github.com/rg3915/django-experience/wiki/Leia-o-README-do-Dev)
-
 [Instalando o pyenv](https://github.com/rg3915/django-experience/wiki/Instalando-o-pyenv)
 
 [Convenções](https://github.com/rg3915/django-experience/wiki/Conven%C3%A7%C3%B5es)
