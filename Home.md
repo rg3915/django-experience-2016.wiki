@@ -15,3 +15,5 @@ Welcome to the django-experience wiki!
 [Managers](https://github.com/rg3915/django-experience/wiki/Managers)
 
 [Custom template tags](https://github.com/rg3915/django-experience/wiki/Custom-template-tags)
+
+[Várias formas de se fazer um formulário](https://github.com/rg3915/django-experience/wiki/V%C3%A1rias-formas-de-se-fazer-um-formul%C3%A1rio)
