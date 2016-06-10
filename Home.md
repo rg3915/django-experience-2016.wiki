@@ -13,3 +13,5 @@ Welcome to the django-experience wiki!
 [Dominando o shell do Django](https://github.com/rg3915/django-experience/wiki/Dominando-o-shell-do-Django)
 
 [Managers](https://github.com/rg3915/django-experience/wiki/Managers)
+
+[Custom template tags](https://github.com/rg3915/django-experience/wiki/Custom-template-tags)
