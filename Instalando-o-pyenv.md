@@ -6,7 +6,7 @@ Com o [pyenv](https://github.com/yyuu/pyenv-installer) você pode instalar vári
 
 ```console
 sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev
-wget curl llvm libncurses5-dev
+sudo apt-get install -y wget curl llvm libncurses5-dev
 ```
 
 * Instalação do [pyenv](https://github.com/yyuu/pyenv-installer)
