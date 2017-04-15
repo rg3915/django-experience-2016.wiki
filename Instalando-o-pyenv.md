@@ -35,10 +35,10 @@ source ~/.bashrc
 pyenv install -l
 ```
 
-* Instalar a versão 3.5.2 do python
+* Instalar a versão 3.6.1 do python
 
 ```console
-pyenv install 3.5.2
+pyenv install 3.6.1
 ```
 
 * Listar as versões do python instaladas no sistema
@@ -47,10 +47,10 @@ pyenv install 3.5.2
 pyenv versions
 ```
 
-* Tornar a versão 3.5.2 do python a default
+* Tornar a versão 3.6.1 do python a default
 
 ```console
-pyenv global 3.5.2
+pyenv global 3.6.1
 ```
 
 * Verificar como ficou após o comando acima
@@ -102,11 +102,11 @@ para ver quais versoes do python tem instaladas na sua maquina digite:
 se quiser instalar a versao mais nova do python:
 
 ```console
-~$: pyenv install 3.5.2
+~$: pyenv install 3.6.1
 ```
 
-depois configure a versão nova (3.5.2):
+depois configure a versão nova (3.6.1):
 
 ```console
-~$: pyenv global 3.5.2
+~$: pyenv global 3.6.1
 ```
